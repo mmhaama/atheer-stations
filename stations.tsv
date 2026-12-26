@@ -257,14 +257,14 @@
 سيد رمضان	https://backup.qurango.net/radio/sayeed_ramadan	0	icon:reciter	Sayed Ramadan	Sayed Ramadan
 الزين محمد أحمد	https://backup.qurango.net/radio/alzain_mohammad_ahmad	0	icon:reciter	Al-Zain Mohammed Ahmed	Al-Zain Mohammed Ahmed
 إذاعة القرآن - الشارقة	https://l3.itworkscdn.net/smcquranlive/quranradiolive/icecast.audio	0	icon:quran	Quran Radio - Sharjah	Koranradio - Sharjah
-إذاعة القرآن - اليمن (صنعاء)	https://halo.streamerr.co/listen/quran_kareem/radio.mp3	0	icon:quran	Quran Radio - Yemen (Sanaa)	Koranradio - Jemen (Sanaa)
-إذاعة المنير - طرابلس	https://live.munir.ly/proxy/almunirtip/stream	0	icon:islam	Al-Munir Radio - Tripoli	Al-Munir Radio - Tripoli
-إذاعة المنير - بنغازي	https://live.munir.ly/proxy/almunir/stream	0	icon:islam	Al-Munir Radio - Benghazi	Al-Munir Radio - Benghazi
-حياة FM - الأردن	https://dc1.serverse.com/proxy/kjxwtpdt/stream	0	icon:islam	Hayat FM - Jordan	Hayat FM - Jordanië
-إذاعة إبراهيم	https://usa6.fastcast4u.com/proxy/ibrahimradio/stream	0	icon:islam	Ibrahim Radio	Ibrahim Radio
-طريق الارتقاء - الحديث النبوي	https://s4.radio.co/s5a0c81b0f/listen	0	icon:hadith	Path to Elevation - Hadith	Weg naar verheffing - Hadith
-Quran for the Soul	https://islamicbulletin.site:8102/stream	0	icon:quran	Quran for the Soul	Quran for the Soul
-Al Husnaa Quran Radio	https://stream.zeno.fm/pyc8kax6f2zuv	0	icon:quran	Al Husnaa Quran Radio	Al Husnaa Quran Radio
+إذاعة القرآن - اليمن (صنعاء)	http://halo.streamerr.co/listen/quran_kareem/radio.mp3	0	icon:quran	Quran Radio - Yemen (Sanaa)	Koranradio - Jemen (Sanaa)
+إذاعة المنير - طرابلس	http://live.munir.ly/proxy/almunirtip/stream	0	icon:islam	Al-Munir Radio - Tripoli	Al-Munir Radio - Tripoli
+إذاعة المنير - بنغازي	http://live.munir.ly/proxy/almunir/stream	0	icon:islam	Al-Munir Radio - Benghazi	Al-Munir Radio - Benghazi
+حياة FM - الأردن	http://dc1.serverse.com/proxy/kjxwtpdt/stream	0	icon:islam	Hayat FM - Jordan	Hayat FM - Jordanië
+إذاعة إبراهيم	http://usa6.fastcast4u.com/proxy/ibrahimradio/stream	0	icon:islam	Ibrahim Radio	Ibrahim Radio
+طريق الارتقاء - الحديث النبوي	http://s4.radio.co/s5a0c81b0f/listen	0	icon:hadith	Path to Elevation - Hadith	Weg naar verheffing - Hadith
+Quran for the Soul	http://islamicbulletin.site:8102/stream	0	icon:quran	Quran for the Soul	Quran for the Soul
+Al Husnaa Quran Radio	http://stream.zeno.fm/pyc8kax6f2zuv	0	icon:quran	Al Husnaa Quran Radio	Al Husnaa Quran Radio
 توفيق الصايغ	https://backup.qurango.net/radio/tawfeeq_assayegh	0	icon:reciter	Tawfeeq As-Sayegh	Tawfeeq As-Sayegh
 أكرم العلاقمي	https://backup.qurango.net/radio/akram_alalaqmi	0	icon:reciter	Akram Al-Alaqmi	Akram Al-Alaqmi
 العيون الكوشي	https://backup.qurango.net/radio/aloyoon_alkoshi	0	icon:reciter	Al-Ayoun Al-Koshi	Al-Ayoun Al-Koshi
