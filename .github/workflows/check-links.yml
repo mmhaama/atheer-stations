@@ -1,0 +1,31 @@
+name: Check station links
+on:
+  schedule:
+    - cron: '17 5 * * 1'   # Mondays, early morning in the Netherlands
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 check_links.py stations-app.json
+      - name: Report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="تقرير فحص روابط الإذاعات"
+          old=$(gh issue list --state open --json number,title --jq ".[] | select(.title==\"$title\") | .number" | head -1)
+          if [ -f report.md ]; then
+            if [ -n "$old" ]; then
+              gh issue edit "$old" --body-file report.md
+              gh issue comment "$old" --body "تم تحديث التقرير بعد الفحص الأسبوعي."
+            else
+              gh issue create --title "$title" --body-file report.md --assignee "$GITHUB_REPOSITORY_OWNER"
+            fi
+          elif [ -n "$old" ]; then
+            gh issue close "$old" --comment "كل الروابط تعمل الآن."
+          fi
