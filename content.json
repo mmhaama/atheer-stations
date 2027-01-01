@@ -1,0 +1,37 @@
+{
+ "adhan": [
+  {"id":"m0","ar":"عبد الباسط عبد الصمد","en":"Abdul Basit Abdus-Samad","url":"https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan Abed Albase6.mp3"},
+  {"id":"m1","ar":"محمد المنشاوي","en":"Mohammad Al-Minshawi","url":"https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan Mohammad Almenshawy.mp3"},
+  {"id":"m2","ar":"محمد رفعت","en":"Mohammad Refaat","url":"https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan Mohammad Ref3at.mp3"},
+  {"id":"m3","ar":"محمد رفعت 2","en":"Mohammad Refaat 2","url":"https://archive.org/download/90---azan---90---azan--many----sound----mp3---alazan_662/042--.mp3"},
+  {"id":"m4","ar":"ناصر القطامي","en":"Nasser Al-Qatami","url":"https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan Nasser Alqatami.mp3"},
+  {"id":"m5","ar":"مصطفى إسماعيل","en":"Mostafa Ismail","url":"https://archive.org/download/azan-mostafa-ismail-from-egyptian-tv/Azan Mostafa Ismail from Egyptian TV.mp3"},
+  {"id":"m6","ar":"مصطفى إسماعيل ٢","en":"Mostafa Ismail 2","url":"https://archive.org/download/Islamic_Tape-34_uP_bY_mUSLEm/146_uP_bY_mUSLEm.Ettounssi.mp3"},
+  {"id":"m7","ar":"محمود علي البنا","en":"Mahmoud Ali Al-Banna","url":"https://archive.org/download/90---azan---90---azan--many----sound----mp3---alazan/043--.mp3"},
+  {"id":"m8","ar":"النقشبندي","en":"Al-Naqshabandi","url":"https://archive.org/download/azan-alnaqshabandy/Azan Alnaqshabandy.mp3"},
+  {"id":"m9","ar":"البهتيمي","en":"Al-Bahtimi","url":"https://archive.org/download/azan-albahtimy/Azan Albahtimy.mp3"},
+  {"id":"fajr_tobar","ar":"نصر الدين طوبار (أذان الفجر)","en":"Nasr El-Din Tobar (Fajr)","url":"https://raw.githubusercontent.com/mmhaama/adhan-64k/main/fajr-tobar.mp3","fajr":true},
+  {"id":"fajr_omran","ar":"محمد عمران (أذان الفجر)","en":"Mohamed Omran (Fajr)","url":"https://raw.githubusercontent.com/mmhaama/adhan-64k/main/fajr-emran.mp3","fajr":true},
+  {"id":"maghrib_refaat","ar":"محمد رفعت (المغرب)","en":"Mohammad Refaat (Maghrib)","url":"https://archive.org/download/hasan_20190421/اذان المغرب لفضيلة الشيخ محمد رفعت رحمة الله.mp3","maghrib":true}
+ ],
+ "backgrounds": [],
+ "reciters": [
+  {"id":"Abdel_Baset_Abd-Samad_TilawaT_Nadira_uP_bY_mUSLEm","ar":"عبد الباسط عبد الصمد","en":"Abdul Basit Abdus Samad","nl":"Abdul Basit Abdus Samad"},
+  {"id":"Abdel_Baset_Abd-Samad_TilawaT-Nadira_uP_bY_mUSLEm","ar":"عبد الباسط عبد الصمد - تسجيلات خارجية","en":"Abdul Basit Abdus Samad - recordings from abroad","nl":"Abdul Basit Abdus Samad - opnames uit het buitenland"},
+  {"id":"Mostafa_Ismaiil_uP_bY_mUSLEm","ar":"مصطفى إسماعيل","en":"Mustafa Ismail","nl":"Mustafa Ismail"},
+  {"id":"Mohammad_Seddik_Al-Minchaoui_uP_bY_mUSLEm","ar":"محمد صديق المنشاوي","en":"Muhammad Siddiq al-Minshawi","nl":"Muhammad Siddiq al-Minshawi"},
+  {"id":"Mohammed_Refat_uP_bY_mUSLEm","ar":"محمد رفعت","en":"Muhammad Rifaat","nl":"Muhammad Rifaat"},
+  {"id":"Mohamad_Mahmoud_Tablaoui_uP_bY_mUSLEm","ar":"محمد محمود الطبلاوي","en":"Muhammad Mahmoud al-Tablawi","nl":"Muhammad Mahmoud al-Tablawi"},
+  {"id":"Al-Chahhat-Mohammed-Anouar_uP_bY_mUSLEm","ar":"الشحات محمد أنور","en":"Al-Shahat Muhammad Anwar","nl":"Al-Shahat Muhammad Anwar"},
+  {"id":"Mahmoud_Al-Chahhat_uP_bY_mUSLEm","ar":"محمود الشحات","en":"Mahmoud al-Shahat","nl":"Mahmoud al-Shahat"},
+  {"id":"Mahmoud_Ali_Al_Banna_uP_bY_mUSLEm","ar":"محمود علي البنا","en":"Mahmoud Ali al-Banna","nl":"Mahmoud Ali al-Banna"},
+  {"id":"20250615_20250615_1737","ar":"كامل يوسف البهتيمي","en":"Kamel Youssef al-Behtimi","nl":"Kamel Youssef al-Behtimi"},
+  {"id":"Sayed_Saiid_uP_bY_mUSLEm","ar":"السيد سعيد","en":"Sayed Saeed","nl":"Sayed Saeed"},
+  {"id":"Mohamed-Abdel-Wahab-Tantaoui_uP_bY_mUSLEm","ar":"محمد عبد الوهاب الطنطاوي","en":"Muhammad Abdul Wahab al-Tantawi","nl":"Muhammad Abdul Wahab al-Tantawi"},
+  {"id":"Ragheb-Mostafa-Ghalwash_uP_bY_mUSLEm","ar":"راغب مصطفى غلوش","en":"Ragheb Mostafa Ghalwash","nl":"Ragheb Mostafa Ghalwash"},
+  {"id":"Abdel-fattah-Al-Tarouti_uP_bY_mUSLEm","ar":"عبد الفتاح الطاروطي","en":"Abdel Fattah al-Tarouti","nl":"Abdel Fattah al-Tarouti"},
+  {"id":"Mohammad_Al-laythi_uP_bY_mUSLEm","ar":"محمد الليثي","en":"Muhammad al-Laythi","nl":"Muhammad al-Laythi"},
+  {"id":"Antar_Saiid_Moslem_uP_bY_mUSLEm","ar":"عنتر سعيد مسلم","en":"Antar Said Muslim","nl":"Antar Said Muslim"},
+  {"id":"Famous_Reciters-Egypt_uP_bY_mUSLEm","ar":"مشاهير القراء في مصر","en":"Famous reciters of Egypt","nl":"Beroemde recitatoren uit Egypte"}
+ ]
+}
