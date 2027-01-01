@@ -16,21 +16,21 @@
  ],
  "backgrounds": [],
  "reciters": [
+  {"id":"Mohammad_Seddik_Al-Minchaoui_uP_bY_mUSLEm","ar":"محمد صديق المنشاوي","en":"Muhammad Siddiq al-Minshawi","nl":"Muhammad Siddiq al-Minshawi"},
   {"id":"Abdel_Baset_Abd-Samad_TilawaT_Nadira_uP_bY_mUSLEm","ar":"عبد الباسط عبد الصمد","en":"Abdul Basit Abdus Samad","nl":"Abdul Basit Abdus Samad"},
   {"id":"Abdel_Baset_Abd-Samad_TilawaT-Nadira_uP_bY_mUSLEm","ar":"عبد الباسط عبد الصمد - تسجيلات خارجية","en":"Abdul Basit Abdus Samad - recordings from abroad","nl":"Abdul Basit Abdus Samad - opnames uit het buitenland"},
   {"id":"Mostafa_Ismaiil_uP_bY_mUSLEm","ar":"مصطفى إسماعيل","en":"Mustafa Ismail","nl":"Mustafa Ismail"},
-  {"id":"Mohammad_Seddik_Al-Minchaoui_uP_bY_mUSLEm","ar":"محمد صديق المنشاوي","en":"Muhammad Siddiq al-Minshawi","nl":"Muhammad Siddiq al-Minshawi"},
   {"id":"Mohammed_Refat_uP_bY_mUSLEm","ar":"محمد رفعت","en":"Muhammad Rifaat","nl":"Muhammad Rifaat"},
-  {"id":"Mohamad_Mahmoud_Tablaoui_uP_bY_mUSLEm","ar":"محمد محمود الطبلاوي","en":"Muhammad Mahmoud al-Tablawi","nl":"Muhammad Mahmoud al-Tablawi"},
+  {"id":"20250615_20250615_1737","ar":"كامل يوسف البهتيمي","en":"Kamel Youssef al-Behtimi","nl":"Kamel Youssef al-Behtimi"},
   {"id":"Al-Chahhat-Mohammed-Anouar_uP_bY_mUSLEm","ar":"الشحات محمد أنور","en":"Al-Shahat Muhammad Anwar","nl":"Al-Shahat Muhammad Anwar"},
   {"id":"Mahmoud_Ali_Al_Banna_uP_bY_mUSLEm","ar":"محمود علي البنا","en":"Mahmoud Ali al-Banna","nl":"Mahmoud Ali al-Banna"},
-  {"id":"20250615_20250615_1737","ar":"كامل يوسف البهتيمي","en":"Kamel Youssef al-Behtimi","nl":"Kamel Youssef al-Behtimi"},
   {"id":"Sayed_Saiid_uP_bY_mUSLEm","ar":"السيد سعيد","en":"Sayed Saeed","nl":"Sayed Saeed"},
+  {"id":"Mohamad_Mahmoud_Tablaoui_uP_bY_mUSLEm","ar":"محمد محمود الطبلاوي","en":"Muhammad Mahmoud al-Tablawi","nl":"Muhammad Mahmoud al-Tablawi"},
   {"id":"Mohamed-Abdel-Wahab-Tantaoui_uP_bY_mUSLEm","ar":"محمد عبد الوهاب الطنطاوي","en":"Muhammad Abdul Wahab al-Tantawi","nl":"Muhammad Abdul Wahab al-Tantawi"},
   {"id":"Ragheb-Mostafa-Ghalwash_uP_bY_mUSLEm","ar":"راغب مصطفى غلوش","en":"Ragheb Mostafa Ghalwash","nl":"Ragheb Mostafa Ghalwash"},
-  {"id":"Abdel-fattah-Al-Tarouti_uP_bY_mUSLEm","ar":"عبد الفتاح الطاروطي","en":"Abdel Fattah al-Tarouti","nl":"Abdel Fattah al-Tarouti"},
   {"id":"Mohammad_Al-laythi_uP_bY_mUSLEm","ar":"محمد الليثي","en":"Muhammad al-Laythi","nl":"Muhammad al-Laythi"},
   {"id":"Antar_Saiid_Moslem_uP_bY_mUSLEm","ar":"عنتر سعيد مسلم","en":"Antar Said Muslim","nl":"Antar Said Muslim"},
   {"id":"Famous_Reciters-Egypt_uP_bY_mUSLEm","ar":"مشاهير القراء في مصر","en":"Famous reciters of Egypt","nl":"Beroemde recitatoren uit Egypte"}
- ]
+ ],
+ "sounds": {"salawat":[],"subhan":[],"hamd":[],"hawqala":[],"istighfar":[]}
 }
