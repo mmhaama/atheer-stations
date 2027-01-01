@@ -12,7 +12,6 @@
 إذاعة القرآن - قطر	http://live.kwikmotion.com/qmcquranradiolive/quranradio/chunks.m3u8	0	icon:quran	Quran Radio - Qatar	Koranradio - Qatar		379
 إذاعة القرآن - الكويت	https://radio.mp3islam.com/listen/quran_radio/radio.mp3	0	icon:quran	Quran Radio - Kuwait	Koranradio - Koeweit		8
 إذاعة القرآن - دبي	https://radio.garden/api/ara/content/listen/p88Trjrc/channel.mp3	0	http://cdn-profiles.tunein.com/s345066/images/logoq.jpg	Quran Radio - Dubai	Koranradio - Dubai		291
-إذاعة القرآن - أم القيوين	https://radio.garden/api/ara/content/listen/9xKHrnKX/channel.mp3	0	icon:quran	Quran Radio - Umm al-Quwain	Koranradio - Umm al-Quwain		293
 إذاعة القرآن - كردستان 107.1	https://radio.garden/api/ara/content/listen/m3zAHsaO/channel.mp3	0	icon:quran	Quran - Kurdistan 107.1	Koran - Koerdistan 107.1		278
 إذاعة آيات القرآن - لبنان	https://stream.zeno.fm/1fatuk10fkhvv	0	https://cdn.onlineradiobox.com/img/l/7/113617.v7.png	Ayat Quran - Lebanon	Ayat Koran - Libanon		203
 إذاعة طريق الارتقاء - لبنان	https://streaming.radio.co/s596b42805/listen	0	https://irtiqaaway.com/wp-content/uploads/2025/03/logo.png	Irtiqaa Way - Lebanon	Irtiqaa Way - Libanon		204
@@ -109,8 +108,6 @@ Al Husnaa Quran Radio	http://stream.zeno.fm/pyc8kax6f2zuv	0	icon:quran	Al Husnaa
 ماجد فاروق	https://radio.xecod.com/station/majid-farouk	0	icon:reciter	Majid Farouk	Majid Farouk		229
 بندر بليلة	https://radio.xecod.com/station/bandar-balila	0	icon:reciter	Bandar Baleela	Bandar Baleela		230
 عمار الملا	https://radio.xecod.com/station/ammar-almulla	0	icon:reciter	Ammar al-Mulla	Ammar al-Mulla		231
-صلاح بو خاطر - مرتل	https://qurango.net/radio/slaah_bukhatir	0	icon:reciter	Salah Bukhatir - Murattal	Salah Bukhatir - Murattal		247
-صلاح بو خاطر	https://radio.xecod.com/station/salah-bukhatir	0	icon:reciter	Salah Bukhatir	Salah Bukhatir		247
 صلاح بو خاطر 2	http://live.mp3quran.net:9878/;stream.mp3	0	icon:reciter	Salah Bukhatir 2	Salah Bukhatir 2		247
 علي حجاج السويسي	http://live.mp3quran.net:9842/	0	icon:reciter	Ali Hajjaj al-Suwaisi	Ali Hajjaj al-Suwaisi		217
 عبدالرشيد صوفي - مرتل	https://qurango.net/radio/abdulrasheed_soufi_assosi.mp3	0	icon:reciter	Abdul Rashid Sufi - Murattal	Abdul Rashid Sufi - Murattal		102
@@ -188,7 +185,6 @@ Al Husnaa Quran Radio	http://stream.zeno.fm/pyc8kax6f2zuv	0	icon:quran	Al Husnaa
 الأربعون النووية بالإنجليزية	http://serverkw.quran-uni.com:8304/;	0	icon:hadith	40 Nawawi (English)	40 Nawawi (Engels)		188
 السنة النبوية	http://stream.radiojar.com/dktga74wdd3vv	0	http://cdn-profiles.tunein.com/s356837/images/logoq.jpg	Al Sunnah	Al Sunnah		388
 السنة	http://andromeda.shoutca.st:8189/live	0	http://cdn-profiles.tunein.com/s356837/images/logoq.jpg	Sunnah	Soenna		254
-راديو السنة	https://radio.garden/api/ara/content/listen/ysSJ5dXd/channel.mp3	0	http://cdn-profiles.tunein.com/s356837/images/logoq.jpg	Sunnah Radio	Soennaradio
 حب النبي	https://radio.garden/api/ara/content/listen/EYahaPlG/channel.mp3	0	http://cdn-radiotime-logos.tunein.com/s201441q.png	Hob Al Nabi	Hob Al Nabi
 الرقية	https://radio.xecod.com/station/roqya	0	icon:islam	Ruqyah	Ruqyah		238
 ميراث الأنبياء	https://radio.garden/api/ara/content/listen/wfpJOGxF/channel.mp3	0	icon:islam	Miraath Al Anbiya	Miraath Al Anbiya		389
@@ -197,11 +193,9 @@ Al Husnaa Quran Radio	http://stream.zeno.fm/pyc8kax6f2zuv	0	icon:quran	Al Husnaa
 تفسير التوحيد	http://serverkw.quran-uni.com:8244/;	0	icon:islam	Tawhid Tafsir	Tawhied Tafsir		30
 علوم القرآن	http://serverkw.quran-uni.com:8252/;	0	icon:islam	Quran Sciences	Koranstudies		117
 مكتبة إسلامية	https://radio.xecod.com/station/local-library	0	icon:islam	Islamic Library	Islam. Bibliotheek		226
-إسلام طشقند	https://radio.islom.uz/islomuz	64	icon:islam	Islom Tashkent	Islom Tasjkent		394
 إسلامنا	https://islamina.com/radio.mp3	0	http://cdn-profiles.tunein.com/s301747/images/logoq.jpg	Islamina	Islamina		10
 إسلامنا 2	https://radio.garden/api/ara/content/listen/Wv7jrk62/channel.mp3	0	http://cdn-profiles.tunein.com/s301747/images/logoq.jpg	Islamina 2	Islamina 2		10
 جو إسلام	https://azuracast.dataplayapps.com/listen/islam/radio.mp3	0	icon:islam	Jow Islam	Jow Islam		210
-النهج	https://node33.obviousapproach.com:9000/stream	64	icon:islam	Nahj	Nahj
 السراج إسلام	https://eu4.fastcast4u.com/proxy/aabdul00?mp=/1	0	icon:islam	Seraj Islam	Seraj Islam		276
 دنكي 100.3	https://radio.garden/api/ara/content/listen/E4TbbAZg/channel.mp3	0	icon:islam	Dange 100.3	Dange 100.3		277
 أبو شادي	https://radio.xecod.com/station/khaledabushady	0	icon:islam	Abu Shadi	Abu Shadi		390
