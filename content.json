@@ -32,5 +32,5 @@
   {"id":"Antar_Saiid_Moslem_uP_bY_mUSLEm","ar":"عنتر سعيد مسلم","en":"Antar Said Muslim","nl":"Antar Said Muslim"},
   {"id":"Famous_Reciters-Egypt_uP_bY_mUSLEm","ar":"مشاهير القراء في مصر","en":"Famous reciters of Egypt","nl":"Beroemde recitatoren uit Egypte"}
  ],
- "sounds": {"salawat":[],"subhan":[],"hamd":[],"hawqala":[],"istighfar":[]}
+ "sounds": {"salawat":[{"ar":"salawat-3","url":"https://raw.githubusercontent.com/mmhaama/atheer-stations/main/sounds/salawat-mydh15nh.mp3"},{"ar":"salawat-4","url":"https://raw.githubusercontent.com/mmhaama/atheer-stations/main/sounds/salawat-mydh2anz.mp3"},{"ar":"salawat-2","url":"https://raw.githubusercontent.com/mmhaama/atheer-stations/main/sounds/salawat-mydh326k.mp3"}],"subhan":[],"hamd":[],"hawqala":[],"istighfar":[]}
 }
